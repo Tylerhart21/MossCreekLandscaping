@@ -17,31 +17,24 @@ const Hero = ({ setPage }) => {
         display: 'flex', flexDirection: 'column', justifyContent: 'center',
         padding: '0 60px', maxWidth: 900,
       }}>
-        <div style={{ fontFamily: "'Source Sans 3', system-ui, sans-serif", fontSize: 11, fontWeight: 600, letterSpacing: '0.16em', textTransform: 'uppercase', color: '#a8c49a', marginBottom: 20 }}>
-          Richardson, TX · DFW Area
+        <div style={{ fontFamily: "'Source Sans 3', system-ui, sans-serif", fontSize: 11, fontWeight: 600, letterSpacing: '0.16em', textTransform: 'uppercase', color: '#a8c49a', marginBottom: 22 }}>
+          Family-Owned · Richardson, TX &amp; North Texas
         </div>
         <h1 style={{
           fontFamily: "'Source Serif 4', Georgia, serif",
-          fontSize: 'clamp(38px, 5vw, 66px)',
-          fontWeight: 300, lineHeight: 1.12, letterSpacing: '-0.02em',
-          color: '#f4f1eb', marginBottom: 12,
+          fontSize: 'clamp(44px, 6vw, 76px)',
+          fontWeight: 400, lineHeight: 1.08, letterSpacing: '-0.02em',
+          color: '#f4f1eb', marginBottom: 22,
         }}>
-          Premier Landscaping &amp; Hardscaping in Richardson, TX
+          Rooted in Craftsmanship.
         </h1>
-        <div style={{
-          fontFamily: "'Source Serif 4', Georgia, serif",
-          fontSize: 'clamp(20px, 2.4vw, 30px)', fontStyle: 'italic',
-          fontWeight: 300, color: 'rgba(244,241,235,0.9)', marginBottom: 22,
-        }}>
-          Rooted in Nature. Crafted for Living.
-        </div>
         <p style={{
-          fontFamily: "'Source Sans 3', system-ui, sans-serif", fontSize: 18, fontStyle: 'italic',
-          color: 'rgba(244,241,235,0.88)', lineHeight: 1.7, maxWidth: 520, marginBottom: 40,
+          fontFamily: "'Source Sans 3', system-ui, sans-serif", fontSize: 18,
+          color: 'rgba(244,241,235,0.9)', lineHeight: 1.7, maxWidth: 560, marginBottom: 40,
         }}>
-          Third-generation craftsmanship, applied to your backyard. Custom Landscaping, Stonework, Turf, Lighting, Fence and Design — built to last.
+          Family-owned landscape design, hardscaping, and outdoor living in Richardson, Texas, serving homeowners and businesses throughout North Texas.
         </p>
-        <div style={{ display: 'flex', gap: 16 }}>
+        <div style={{ display: 'flex', gap: 16, flexWrap: 'wrap' }}>
           <button onClick={() => { setPage('Contact'); setTimeout(() => document.getElementById('estimate-form')?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 120); }} style={{
             fontFamily: "'Source Sans 3', system-ui, sans-serif", fontSize: 12, fontWeight: 600,
             letterSpacing: '0.08em', textTransform: 'uppercase',
@@ -52,7 +45,7 @@ const Hero = ({ setPage }) => {
             onMouseEnter={e => e.currentTarget.style.background = '#1e3b1e'}
             onMouseLeave={e => e.currentTarget.style.background = '#2d5626'}
           >Schedule a Consultation</button>
-          <button onClick={() => setPage('Services')} style={{
+          <button onClick={() => setPage('OurWork')} style={{
             fontFamily: "'Source Sans 3', system-ui, sans-serif", fontSize: 12, fontWeight: 600,
             letterSpacing: '0.08em', textTransform: 'uppercase',
             background: 'transparent', color: '#f4f1eb',

@@ -30,7 +30,7 @@ const AboutSection = ({ full = false, setPage }) => (
         <div>
           <div style={{ fontFamily: "'Source Sans 3', system-ui, sans-serif", fontSize: 10, fontWeight: 600, letterSpacing: '0.14em', textTransform: 'uppercase', color: '#6b8c5a', marginBottom: 14 }}>Our Story</div>
           <h2 style={{ fontFamily: "'Source Serif 4', Georgia, serif", fontSize: 'clamp(30px,3.5vw,44px)', fontWeight: 400, color: '#1e3b1e', lineHeight: 1.2, letterSpacing: '-0.02em', marginBottom: 20 }}>
-            Your Trusted Local Landscaper in Richardson
+            A family-owned landscaper, rooted in Richardson.
           </h2>
           <p style={{ fontFamily: "'Source Sans 3', system-ui, sans-serif", fontSize: 15, color: '#3d2b1f', lineHeight: 1.75, marginBottom: 16 }}>
             Moss Creek was founded by Regan Keane, a third-generation landscaper who grew up around the industry and learned the value of hard work, quality craftsmanship, and treating people right.

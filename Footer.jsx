@@ -20,12 +20,12 @@ const Footer = ({ setPage }) => (
         {/* Nav */}
         <div>
           <div style={{ fontFamily: "'Source Sans 3', system-ui, sans-serif", fontSize: 9, fontWeight: 600, letterSpacing: '0.12em', textTransform: 'uppercase', color: '#6b8c5a', marginBottom: 16 }}>Navigation</div>
-          {['Home', 'About', 'Services', 'Blog', 'Contact'].map(link => (
-            <button key={link} onClick={() => setPage(link)} style={{
+          {[['Home', 'Home'], ['About', 'About'], ['Services', 'Services'], ['Our Work', 'OurWork'], ['Blog', 'Blog'], ['Contact', 'Contact']].map(([label, p]) => (
+            <button key={p} onClick={() => setPage(p)} style={{
               display: 'block', fontFamily: "'Source Sans 3', system-ui, sans-serif", fontSize: 14,
               color: 'rgba(244,241,235,0.75)', background: 'none', border: 'none',
               cursor: 'pointer', padding: '4px 0', textAlign: 'left',
-            }}>{link}</button>
+            }}>{label}</button>
           ))}
         </div>
 

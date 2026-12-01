@@ -15,7 +15,7 @@
   <base href="/" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Landscaping Richardson TX | Moss Creek Landscaping</title>
-  <meta name="description" content="Transform your North Texas property with Moss Creek Landscaping. We specialize in climate-resilient landscape design, hardscaping, and smart irrigation in Richardson, TX." />
+  <meta name="description" content="Family-owned landscape design, hardscaping, tree care, and irrigation in Richardson, TX and across North Texas. Book a consultation with Moss Creek." />
   <meta name="author" content="Moss Creek Landscaping" />
   <link rel="canonical" href="https://mosscreeklandscaping.com/" />
   <link rel="icon" type="image/png" href="assets/MCL-logo.png" />
@@ -25,7 +25,7 @@
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Moss Creek Landscaping" />
   <meta property="og:title" content="Moss Creek Landscaping — Rooted in Nature. Crafted for Living." />
-  <meta property="og:description" content="Transform your North Texas property with Moss Creek Landscaping. We specialize in climate-resilient landscape design, hardscaping, and smart irrigation in Richardson, TX." />
+  <meta property="og:description" content="Family-owned landscape design, hardscaping, tree care, and irrigation in Richardson, TX and across North Texas. Book a consultation with Moss Creek." />
   <meta property="og:url" content="https://mosscreeklandscaping.com/" />
   <meta property="og:image" content="https://mosscreeklandscaping.com/assets/home-feature.jpg" />
   <meta property="og:image:width" content="1024" />
@@ -34,7 +34,7 @@
   <!-- Twitter / X -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Moss Creek Landscaping — Rooted in Nature. Crafted for Living." />
-  <meta name="twitter:description" content="Transform your North Texas property with Moss Creek Landscaping. Climate-resilient landscape design, hardscaping, and smart irrigation in Richardson, TX." />
+  <meta name="twitter:description" content="Family-owned landscape design, hardscaping, tree care, and irrigation in Richardson, TX and across North Texas. Schedule a consultation today." />
   <meta name="twitter:image" content="https://mosscreeklandscaping.com/assets/home-feature.jpg" />
 
   <!-- LocalBusiness structured data (Schema.org) -->
@@ -163,17 +163,14 @@
     /* ── Mobile (≤ 768px) ─────────────────────────────────────── */
     @media (max-width: 768px) {
 
-      /* Nav: tighten and hide page links (keep logo + Free Estimate) */
+      /* Nav: swap desktop links for the hamburger menu */
       nav { padding: 0 16px !important; height: 64px !important; }
       nav > button:first-child img { width: 36px !important; height: 36px !important; }
       nav > button:first-child div > div:first-child { font-size: 14px !important; }
       nav > button:first-child div > div:last-child { font-size: 7px !important; }
-      nav > div { gap: 8px !important; }
-      nav > div > button:not(:last-child) { display: none !important; }
-      nav > div > button:last-child {
-        font-size: 10px !important;
-        padding: 8px 14px !important;
-      }
+      .mc-nav-desktop { display: none !important; }
+      .mc-nav-burger { display: flex !important; }
+      .mc-nav-mobilemenu { top: 64px !important; }
 
       /* Sections: reduce padding everywhere except full-bleed hero */
       section:not([style*="100vh"]) { padding: 56px 20px !important; }
@@ -341,7 +338,7 @@
                   Built across DFW.
                 </h2>
               </div>
-              <button onClick={() => setPage('Services')} style={{
+              <button onClick={() => setPage('OurWork')} style={{
                 fontFamily: "'Source Sans 3', system-ui, sans-serif", fontSize: 11, fontWeight: 600,
                 letterSpacing: '0.08em', textTransform: 'uppercase',
                 background: 'transparent', color: '#f4f1eb',
@@ -370,22 +367,29 @@
 
     // ── CTA Banner ───────────────────────────────────────────
     const CTABanner = ({ setPage }) => (
-      <section style={{ background: '#ede8dc', padding: '72px 40px', textAlign: 'center', borderTop: '1px solid #c4b99a' }}>
-        <div style={{ maxWidth: 600, margin: '0 auto' }}>
-          <div style={{ fontFamily: "'Source Sans 3', system-ui, sans-serif", fontSize: 10, fontWeight: 600, letterSpacing: '0.14em', textTransform: 'uppercase', color: '#6b8c5a', marginBottom: 16 }}>Ready to Start?</div>
-          <h2 style={{ fontFamily: "'Source Serif 4', Georgia, serif", fontSize: 'clamp(28px,4vw,44px)', fontWeight: 400, color: '#1e3b1e', lineHeight: 1.2, marginBottom: 16 }}>
-            Your outdoor space is waiting.
+      <section style={{ background: '#2a2724', padding: '88px 40px', textAlign: 'center' }}>
+        <div style={{ maxWidth: 640, margin: '0 auto' }}>
+          <div style={{ fontFamily: "'Source Sans 3', system-ui, sans-serif", fontSize: 10, fontWeight: 600, letterSpacing: '0.16em', textTransform: 'uppercase', color: '#b4894e', marginBottom: 16 }}>Start a Conversation</div>
+          <h2 style={{ fontFamily: "'Source Serif 4', Georgia, serif", fontSize: 'clamp(30px,4vw,48px)', fontWeight: 400, color: '#f4f1eb', lineHeight: 1.15, marginBottom: 18 }}>
+            Let's discuss your property.
           </h2>
-          <p style={{ fontFamily: "'Source Sans 3', system-ui, sans-serif", fontSize: 15, fontStyle: 'italic', color: '#6b4f35', lineHeight: 1.7, marginBottom: 32 }}>
-            Free estimates. No pressure. Just a conversation about what your space could become.
+          <p style={{ fontFamily: "'Source Sans 3', system-ui, sans-serif", fontSize: 16, color: 'rgba(244,241,235,0.8)', lineHeight: 1.75, marginBottom: 34 }}>
+            Tell us about your project and we'll set up a consultation to walk the property and talk through what's possible. No pressure, just a straightforward conversation about the work.
           </p>
-          <button onClick={() => { setPage('Contact'); setTimeout(() => document.getElementById('estimate-form')?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 120); }} style={{
-            fontFamily: "'Source Sans 3', system-ui, sans-serif", fontSize: 12, fontWeight: 600,
-            letterSpacing: '0.08em', textTransform: 'uppercase',
-            background: '#2d5626', color: '#f4f1eb',
-            border: '2px solid #2d5626', borderRadius: 4,
-            padding: '14px 40px', cursor: 'pointer', boxShadow: '0 4px 16px rgba(30,59,30,0.22)',
-          }}>Schedule a Consultation</button>
+          <div style={{ display: 'flex', gap: 16, justifyContent: 'center', flexWrap: 'wrap' }}>
+            <button onClick={() => { setPage('Contact'); setTimeout(() => document.getElementById('estimate-form')?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 120); }} style={{
+              fontFamily: "'Source Sans 3', system-ui, sans-serif", fontSize: 12, fontWeight: 600,
+              letterSpacing: '0.08em', textTransform: 'uppercase',
+              background: '#2d5626', color: '#f4f1eb', border: '2px solid #2d5626', borderRadius: 4,
+              padding: '14px 34px', cursor: 'pointer',
+            }}>Schedule a Consultation</button>
+            <a href="tel:+19728000155" style={{
+              fontFamily: "'Source Sans 3', system-ui, sans-serif", fontSize: 12, fontWeight: 600,
+              letterSpacing: '0.08em', textTransform: 'uppercase',
+              background: 'transparent', color: '#f4f1eb', border: '2px solid rgba(244,241,235,0.4)', borderRadius: 4,
+              padding: '14px 34px', textDecoration: 'none', display: 'inline-flex', alignItems: 'center',
+            }}>Call (972) 800-0155</a>
+          </div>
         </div>
       </section>
     );
@@ -589,14 +593,155 @@
 
     // Home order: Hero → Trust bar → Meet Regan/video → Consultation form
     //           → Project photos → Services → Google reviews → CTA → Footer
+    const navPath = (path) => { window.history.pushState({}, '', path); window.dispatchEvent(new PopStateEvent('popstate')); };
+    const eyebrowS = { fontFamily: "'Source Sans 3', system-ui, sans-serif", fontSize: 10, fontWeight: 600, letterSpacing: '0.14em', textTransform: 'uppercase', color: '#6b8c5a', marginBottom: 14 };
+
+    // ── Company intro: three generations ─────────────────────
+    const CompanyIntroSection = ({ setPage }) => (
+      <section style={{ background: '#f4f1eb', padding: '88px 40px' }}>
+        <div style={{ maxWidth: 1100, margin: '0 auto', display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 56, alignItems: 'center' }}>
+          <div>
+            <div style={eyebrowS}>The Moss Creek Story</div>
+            <h2 style={{ fontFamily: "'Source Serif 4', Georgia, serif", fontSize: 'clamp(28px,3.5vw,44px)', fontWeight: 400, color: '#1e3b1e', lineHeight: 1.15, letterSpacing: '-0.02em', marginBottom: 20 }}>
+              Three generations of craftsmanship.
+            </h2>
+            <p style={{ fontFamily: "'Source Sans 3', system-ui, sans-serif", fontSize: 16, color: '#3d2b1f', lineHeight: 1.8, marginBottom: 16 }}>
+              Moss Creek Landscaping was founded by Regan Keane, a third-generation landscaper who grew up around the trade. He learned early that the work is really about people: doing right by them, and building outdoor spaces worth putting your name on.
+            </p>
+            <p style={{ fontFamily: "'Source Sans 3', system-ui, sans-serif", fontSize: 16, color: '#6b4f35', lineHeight: 1.8, marginBottom: 28 }}>
+              Based in Richardson, Texas, we design, build, and care for landscapes for homeowners and businesses across North Texas, from custom gardens and stone patios to irrigation, drainage, and tree care.
+            </p>
+            <button onClick={() => setPage('About')} style={{
+              fontFamily: "'Source Sans 3', system-ui, sans-serif", fontSize: 12, fontWeight: 600,
+              letterSpacing: '0.08em', textTransform: 'uppercase', background: 'transparent', color: '#2d5626',
+              border: '2px solid #2d5626', borderRadius: 4, padding: '12px 28px', cursor: 'pointer',
+            }}>More About Moss Creek</button>
+          </div>
+          <div style={{ position: 'relative' }}>
+            <img src="../../assets/front-yard-landscape.webp" alt="A completed Moss Creek front-yard landscape in North Texas" style={{ width: '100%', borderRadius: 6, display: 'block', objectFit: 'cover', maxHeight: 440 }} />
+          </div>
+        </div>
+      </section>
+    );
+
+    // ── The Moss Creek approach (process) ────────────────────
+    const PROCESS_STEPS = [
+      ['01', 'Consultation', 'We start with a conversation about your property, your goals, and your budget.'],
+      ['02', 'Property assessment', 'We walk the site and look at drainage, grade, soil, sun, and existing plantings.'],
+      ['03', 'Design & recommendations', 'We develop a plan and talk through plant choices, materials, and layout.'],
+      ['04', 'Proposal', 'You receive a clear, detailed proposal with the scope and pricing laid out.'],
+      ['05', 'Installation', 'Our team builds the project, keeping you updated as the work progresses.'],
+      ['06', 'Final walkthrough', 'We walk the finished project with you and go over how to care for it.'],
+    ];
+    const ProcessSection = () => (
+      <section style={{ background: '#ede8dc', padding: '84px 40px', borderTop: '1px solid #e0d9c8', borderBottom: '1px solid #e0d9c8' }}>
+        <div style={{ maxWidth: 1100, margin: '0 auto' }}>
+          <div style={{ maxWidth: 560, marginBottom: 48 }}>
+            <div style={eyebrowS}>How We Work</div>
+            <h2 style={{ fontFamily: "'Source Serif 4', Georgia, serif", fontSize: 'clamp(28px,3.5vw,44px)', fontWeight: 400, color: '#1e3b1e', lineHeight: 1.15, letterSpacing: '-0.02em' }}>
+              The Moss Creek approach.
+            </h2>
+          </div>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '40px 48px' }}>
+            {PROCESS_STEPS.map(([n, t, d]) => (
+              <div key={n} style={{ borderTop: '2px solid #c4b99a', paddingTop: 18 }}>
+                <div style={{ fontFamily: "'Source Serif 4', Georgia, serif", fontSize: 30, fontWeight: 400, color: '#b4894e', lineHeight: 1, marginBottom: 12 }}>{n}</div>
+                <div style={{ fontFamily: "'Source Serif 4', Georgia, serif", fontSize: 21, fontWeight: 600, color: '#1e3b1e', marginBottom: 8 }}>{t}</div>
+                <div style={{ fontFamily: "'Source Sans 3', system-ui, sans-serif", fontSize: 14.5, color: '#6b4f35', lineHeight: 1.7 }}>{d}</div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+    );
+
+    // ── Service areas ────────────────────────────────────────
+    const SERVICE_AREAS = [
+      ['Richardson', null], ['Plano', '/landscaping-plano-tx'], ['Frisco', '/landscaping-frisco-tx'],
+      ['Allen', '/landscaping-allen-tx'], ['McKinney', '/landscaping-mckinney-tx'], ['Addison', '/landscaping-addison-tx'],
+      ['Dallas', '/landscaping-dallas-tx'], ['Highland Park', null], ['University Park', null],
+    ];
+    const ServiceAreasSection = () => (
+      <section style={{ background: '#f4f1eb', padding: '84px 40px' }}>
+        <div style={{ maxWidth: 900, margin: '0 auto' }}>
+          <div style={eyebrowS}>Service Area</div>
+          <h2 style={{ fontFamily: "'Source Serif 4', Georgia, serif", fontSize: 'clamp(26px,3vw,40px)', fontWeight: 400, color: '#1e3b1e', lineHeight: 1.2, letterSpacing: '-0.02em', marginBottom: 18 }}>
+            Serving Richardson and North Texas.
+          </h2>
+          <p style={{ fontFamily: "'Source Sans 3', system-ui, sans-serif", fontSize: 16, color: '#6b4f35', lineHeight: 1.8, marginBottom: 28, maxWidth: 680 }}>
+            Based in Richardson, we work with homeowners and businesses across the greater Dallas–Fort Worth area. A few of the communities we serve:
+          </p>
+          <div style={{ display: 'flex', flexWrap: 'wrap', gap: 12 }}>
+            {SERVICE_AREAS.map(([name, path]) => (
+              path ? (
+                <a key={name} href={path} onClick={(e) => { e.preventDefault(); navPath(path); }}
+                  style={{ fontFamily: "'Source Sans 3', system-ui, sans-serif", fontSize: 13, fontWeight: 600, color: '#1e3b1e', background: '#ede8dc', border: '1px solid #c4b99a', borderRadius: 999, padding: '8px 18px', textDecoration: 'none' }}>{name}</a>
+              ) : (
+                <span key={name} style={{ fontFamily: "'Source Sans 3', system-ui, sans-serif", fontSize: 13, fontWeight: 600, color: '#6b4f35', background: '#f4f1eb', border: '1px solid #c4b99a', borderRadius: 999, padding: '8px 18px' }}>{name}</span>
+              )
+            ))}
+          </div>
+        </div>
+      </section>
+    );
+
+    // ── Our Work (portfolio) ─────────────────────────────────
+    const PORTFOLIO = [
+      { img: '../../assets/bluestone-patio-steps.webp', title: 'Bluestone Patio & Steps', city: 'Plano', caption: 'A natural slate-blue flagstone covered patio and wide front steps, set against the home’s columns and finished with turf and clean mortar joints.' },
+      { img: '../../assets/front-yard-landscape.webp', title: 'Front Yard Landscape', city: 'Richardson', caption: 'A full front-yard renewal with stone-edged planting beds, mature crepe myrtles, seasonal color, and a manicured lawn framing the entry.' },
+      { img: '../../assets/modern-walkway-beds.webp', title: 'Modern Walkway & Beds', city: 'Allen', caption: 'A clean paver-and-gravel walkway with layered foundation beds, specimen trees, pansies, and fresh mulch at a new-build home.' },
+      { img: '../../assets/seasonal-color-beds.webp', title: 'Seasonal Color & Bed Design', city: 'McKinney', caption: 'Stone-edged beds with mixed shrubs, ornamental grasses, and seasonal color wrapping the corner of the home.' },
+      { img: '../../assets/retaining-wall.webp', title: 'Retaining Wall & Grading', city: 'Highland Park', caption: 'A structural stone-faced retaining wall that reshapes the grade, holds the planted beds, and ties into the surrounding lawn.' },
+      { img: '../../assets/landscape-lighting.webp', title: 'Landscape Lighting & Beds', city: 'Frisco', caption: 'Warm façade and path lighting bringing stone-edged beds, roses, and boxwoods to life in the evening.' },
+    ];
+    const OurWorkPage = ({ setPage }) => (
+      <div style={{ paddingTop: 72 }}>
+        <div style={{ background: '#2a2724', padding: '72px 40px 64px' }}>
+          <div style={{ maxWidth: 1100, margin: '0 auto' }}>
+            <div style={{ fontFamily: "'Source Sans 3', system-ui, sans-serif", fontSize: 10, fontWeight: 600, letterSpacing: '0.14em', textTransform: 'uppercase', color: '#6b8c5a', marginBottom: 14 }}>Our Work</div>
+            <h1 style={{ fontFamily: "'Source Serif 4', Georgia, serif", fontSize: 'clamp(38px,5vw,62px)', fontWeight: 400, color: '#f4f1eb', lineHeight: 1.1, letterSpacing: '-0.01em', marginBottom: 18 }}>
+              Recent projects across North Texas.
+            </h1>
+            <p style={{ fontFamily: "'Source Sans 3', system-ui, sans-serif", fontSize: 17, color: 'rgba(244,241,235,0.8)', lineHeight: 1.7, maxWidth: 640 }}>
+              A look at real Moss Creek projects, from hardscaping and landscape design to seasonal planting and lighting.
+            </p>
+          </div>
+        </div>
+        <section style={{ background: '#f4f1eb', padding: '64px 40px' }}>
+          <div style={{ maxWidth: 1040, margin: '0 auto', display: 'flex', flexDirection: 'column', gap: 64 }}>
+            {PORTFOLIO.map((p, i) => (
+              <div key={p.title} style={{ display: 'grid', gridTemplateColumns: '1.25fr 1fr', gap: 44, alignItems: 'center', direction: i % 2 ? 'rtl' : 'ltr' }}>
+                <div style={{ direction: 'ltr', borderRadius: 6, overflow: 'hidden', aspectRatio: '4/3', boxShadow: '0 4px 20px rgba(30,59,30,0.12)' }}>
+                  <img src={p.img} alt={`${p.title} in ${p.city}, TX by Moss Creek Landscaping`} style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }} />
+                </div>
+                <div style={{ direction: 'ltr' }}>
+                  <div style={{ fontFamily: "'Source Sans 3', system-ui, sans-serif", fontSize: 10, fontWeight: 600, letterSpacing: '0.12em', textTransform: 'uppercase', color: '#6b8c5a', marginBottom: 10 }}>{p.city}, TX</div>
+                  <h2 style={{ fontFamily: "'Source Serif 4', Georgia, serif", fontSize: 'clamp(24px,2.6vw,32px)', fontWeight: 600, color: '#1e3b1e', lineHeight: 1.2, marginBottom: 14 }}>{p.title}</h2>
+                  <p style={{ fontFamily: "'Source Sans 3', system-ui, sans-serif", fontSize: 16, color: '#3d2b1f', lineHeight: 1.8 }}>{p.caption}</p>
+                </div>
+              </div>
+            ))}
+          </div>
+        </section>
+        <CTABanner setPage={setPage} />
+        <Footer setPage={setPage} />
+      </div>
+    );
+
+    // Home order (brief-aligned editorial flow): Hero -> trust bar -> company
+    // intro -> services -> featured work -> approach -> reviews -> service areas
+    // -> consultation form -> final CTA -> footer.
     const HomePage = ({ setPage }) => (
       <div>
         <Hero setPage={setPage} />
         <TrustBar />
-        <HomeContactForm />
-        <ProjectGallery setPage={setPage} />
+        <CompanyIntroSection setPage={setPage} />
         <ServicesSection full={false} setPage={setPage} />
+        <ProjectGallery setPage={setPage} />
+        <ProcessSection />
         <ReviewsSection />
+        <ServiceAreasSection />
+        <HomeContactForm />
         <CTABanner setPage={setPage} />
         <Footer setPage={setPage} />
       </div>
@@ -613,6 +758,7 @@
       '/':         'Home',
       '/about':    'About',
       '/services': 'Services',
+      '/our-work': 'OurWork',
       '/blog':     'Blog',
       '/contact':  'Contact',
     };
@@ -620,6 +766,7 @@
       Home:     '/',
       About:    '/about',
       Services: '/services',
+      OurWork:  '/our-work',
       Blog:     '/blog',
       Contact:  '/contact',
     };
@@ -645,11 +792,13 @@
     // Per-page document metadata for SEO + social previews.
     const PAGE_META = {
       Home:     { title: 'Landscaping Richardson TX | Moss Creek Landscaping',
-                  description: 'Transform your North Texas property with Moss Creek Landscaping. We specialize in climate-resilient landscape design, hardscaping, and smart irrigation in Richardson, TX.' },
+                  description: 'Family-owned landscape design, hardscaping, tree care, and irrigation in Richardson, TX and across North Texas. Book a consultation with Moss Creek.' },
       About:    { title: 'About Moss Creek Landscaping — Three Generations in Richardson, TX',
-                  description: 'Family-rooted, craft-forward landscape design and installation in Richardson, TX and the DFW area. Meet the team behind Moss Creek.' },
+                  description: 'Family-owned landscape design and installation in Richardson, TX and North Texas. Meet Regan Keane, founder of Moss Creek Landscaping.' },
       Services: { title: 'Landscaping Services — Garden Design, Hardscaping & Tree Care in DFW',
                   description: 'Custom garden design, hardscaping, outdoor kitchens, tree care, irrigation, and drainage solutions across Richardson, TX and the greater DFW area.' },
+      OurWork:  { title: 'Our Work — Landscape & Hardscape Projects | Moss Creek Landscaping',
+                  description: 'A portfolio of real Moss Creek Landscaping projects across North Texas: patios, walkways, retaining walls, landscape design, seasonal color, and lighting.' },
       Blog:     { title: 'The Moss Creek Journal — Landscaping Tips for Richardson, TX & DFW',
                   description: 'Expert landscaping advice from three generations in DFW. Seasonal planting, hardscape guides, tree care, and outdoor living tips for North Texas homeowners.' },
       Contact:  { title: 'Contact Moss Creek Landscaping — Free Estimates in Richardson, TX',
@@ -769,6 +918,7 @@
           <Nav page={page} setPage={changePage} />
           {page === 'Home'     && <HomePage     setPage={changePage} />}
           {page === 'Services' && <ServicesPage setPage={changePage} />}
+          {page === 'OurWork'  && <OurWorkPage  setPage={changePage} />}
           {page === 'About'    && <AboutPage    setPage={changePage} />}
           {page === 'Blog'     && <BlogPage     setPage={changePage} activeSlug={blogSlug} setActiveSlug={changeBlogSlug} />}
           {page === 'Contact'  && <ContactPageFull setPage={changePage} />}
