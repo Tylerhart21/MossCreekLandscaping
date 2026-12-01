@@ -4,7 +4,7 @@ const teamMembers = [
     name: 'Regan Keane',
     title: 'Founder',
     bio: 'With more than a decade of landscaping experience, Regan carries on his family\'s third-generation tradition of integrity and creativity in every project he leads.',
-    img: '../../assets/Regan.png',
+    img: '../../assets/regan-keane.webp',
   },
 ];
 
@@ -63,7 +63,7 @@ const AboutSection = ({ full = false, setPage }) => (
       {full && (
         <div>
           <div style={{ fontFamily: "'Source Sans 3', system-ui, sans-serif", fontSize: 10, fontWeight: 600, letterSpacing: '0.14em', textTransform: 'uppercase', color: '#6b8c5a', marginBottom: 14 }}>Meet the Founder</div>
-          <h3 style={{ fontFamily: "'Source Serif 4', Georgia, serif", fontSize: 36, fontWeight: 400, color: '#1e3b1e', marginBottom: 40 }}>The person behind the work.</h3>
+          <h3 style={{ fontFamily: "'Source Serif 4', Georgia, serif", fontSize: 36, fontWeight: 400, color: '#1e3b1e', marginBottom: 40 }}>The owner you'll actually work with.</h3>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: 48, alignItems: 'center' }}>
             <div style={{ flex: '0 0 320px', maxWidth: 320, borderRadius: 6, overflow: 'hidden', aspectRatio: '4/5', boxShadow: '0 8px 32px rgba(30,59,30,0.16)' }}>
               <img src={teamMembers[0].img} alt={teamMembers[0].name} style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'top', display: 'block' }} />
